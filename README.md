@@ -6,7 +6,7 @@ A collection of small, standalone Python scripts.
 
 Each tool is a standalone command-line script that declares its own dependencies using [PEP 723](https://peps.python.org/pep-0723/) inline script metadata.
 
-No scripts have been added yet.
+* [hello](docs/scripts/hello.md) prints a greeting for an optional name.
 
 ## Installation
 
