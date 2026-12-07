@@ -2,6 +2,27 @@
 
 Thank you for considering contributing to this repository! Below are the conventions used to keep the codebase and git history clean and consistent.
 
+## Adding a script
+
+Use the same `snake_case` name for the script and its Markdown documentation. Give the script a dedicated test file with that same name prefixed by `test_`.
+
+For example, adding `csv_to_markdown.py` would give this layout:
+
+```text
+python-scripts/
+├── csv_to_markdown.py
+├── tests/
+│   └── test_csv_to_markdown.py
+└── docs/
+    ├── scripts/
+    │   └── csv_to_markdown.md
+    ├── adr/
+    │   └── 0001-organize-repository-content.md
+    └── licensing.md
+```
+
+In the script’s Markdown file, describe what it does and show how to run it. Add a short entry under Tools in the [README](README.md) and link it to that file.
+
 ## Commit Messages
 
 This project follows the [Conventional Commits](https://conventionalcommits.org) specification to keep the git history readable and consistent.
@@ -32,7 +53,7 @@ For breaking changes or additional rules, refer to the full [Conventional Commit
 
 ## Architecture Decisions
 
-Significant architectural and technical decisions are recorded in [`docs/adr/`](docs/adr/).
+Record a technical or structural choice in an architecture decision record (ADR) when the reasoning or trade-offs will matter to someone revisiting it. An ADR can cover the repository or an individual script. Keep routine script-specific rationale in the script's own documentation. See [`docs/adr/`](docs/adr/) for the existing records.
 
 ## License
 

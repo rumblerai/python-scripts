@@ -6,7 +6,7 @@ A collection of small, standalone Python scripts.
 
 Each tool is a standalone command-line script that declares its own dependencies using [PEP 723](https://peps.python.org/pep-0723/) inline script metadata.
 
-* **`<tool-name>.py`** – Brief description of what this tool does.
+No scripts have been added yet.
 
 ## Installation
 
@@ -19,7 +19,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 ## Usage
 
 ```bash
-uv run <tool-name>.py --help
+uv run <script_name>.py --help
 ```
 
 ## Documentation
