@@ -30,21 +30,23 @@ This project follows the [Conventional Commits](https://conventionalcommits.org)
 ### Format
 
 ```text
+<type>(<script_name>): <short description in imperative mood>
 <type>: <short description in imperative mood>
 ```
 
 * Keep the subject line under 72 characters.
-* Do not use scopes (e.g., use `feat: add json parser`, not `feat(parser): add json parser`).
+* Use the script’s filename stem as the scope for commits that affect a single script, including changes to its tests or documentation. For `hello.py`, use `hello` as the scope.
+* Leave the scope off commits that affect multiple scripts or the repository as a whole.
 
 ### Common Types
 
 | Type | When to Use | Example |
 | :--- | :--- | :--- |
-| **`feat`** | Adding a new tool, command, or capability | `feat: add csv to markdown converter` |
-| **`fix`** | Fixing a bug or broken behavior | `fix: handle empty input files without crashing` |
+| **`feat`** | Adding a new tool, command, or capability | `feat(hello): add greeting with optional name` |
+| **`fix`** | Fixing a bug or broken behavior | `fix(csv_to_markdown): handle empty input files` |
 | **`docs`** | Updating `README.md`, `docs/`, or docstrings | `docs: add licensing rationale` |
-| **`refactor`** | Restructuring code without changing behavior | `refactor: simplify argument parsing logic` |
-| **`test`** | Adding or updating `pytest` tests | `test: add unit tests for date formatting` |
+| **`refactor`** | Restructuring code without changing behavior | `refactor(hello): simplify argument parsing` |
+| **`test`** | Adding or updating `pytest` tests | `test(hello): cover the default greeting` |
 | **`build`** | Changing dependencies (`pyproject.toml`) or build setup | `build: add click dependency` |
 | **`ci`** | Updating GitHub Actions or linter workflows | `ci: run ruff on pull requests` |
 | **`chore`** | Routine repo maintenance (`.gitignore`, formatting) | `chore: update .gitignore for uv cache` |
